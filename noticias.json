@@ -1,0 +1,32 @@
+{
+  "actualizado": "2026-12-08T10:30:00-03:00",
+  "novedades": [
+    {"fecha": "2026-12-08", "categoria": "nacional", "prioridad": 1,
+     "titulo": "Monotributo 2027: ARCA publicará en enero las nuevas escalas; la recategorización vence el 5 de febrero",
+     "por_que": "Define la categoría de tus clientes desde febrero: conviene correr la proyección de recategorización con lo facturado en 2026 antes de que salgan las tablas.",
+     "fuente": "iProfesional", "url": "https://www.iprofesional.com/impuestos/471340-monotributo-2027-quienes-deben-recategorizarse-y-como-hacer-el-tramite"},
+    {"fecha": "2026-12-08", "categoria": "nacional", "prioridad": 2,
+     "titulo": "Calendario de vencimientos ARCA de diciembre 2026",
+     "por_que": "Autónomos y empleadores del 9 al 11/12; anticipos de Ganancias personas humanas del 14 al 16/12; cuota de Monotributo el 21/12; IVA del 18 al 24/12.",
+     "fuente": "Examedia", "url": "https://www.examedia.com.ar/portada/post/88377531"}
+  ],
+  "proximas": [
+    {"fecha": "2026-12-18", "categoria": "laboral", "prioridad": 1,
+     "titulo": "Vence la segunda cuota del aguinaldo (art. 122 LCT)",
+     "por_que": "18/12 es el vencimiento legal; con los 4 días hábiles del art. 128 LCT el pago puede llegar hasta el 24/12. Revisá las liquidaciones de tus clientes con empleados.",
+     "fuente": "Infobae", "url": "https://www.infobae.com/economia/2026/12/01/cuando-se-cobra-el-aguinaldo-de-diciembre-2026/"},
+    {"fecha": "2026-12-18", "categoria": "nacional", "prioridad": 2,
+     "titulo": "RG 5927/2026: plazo para cumplir deberes formales omitidos y acceder a la reducción de multas",
+     "por_que": "Los deberes formales que originaron las multas deben cumplirse hasta el 18/12/2026 para gozar del beneficio del art. 17 de la Ley 27.826.",
+     "fuente": "Boletín Oficial", "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350245/20261112"},
+    {"fecha": "2026-12-30", "categoria": "nacional", "prioridad": 2,
+     "titulo": "RG 5920/2026: adhesión a los planes de pago para MiPyMEs, pequeños contribuyentes y sector salud hasta el 30/12",
+     "por_que": "Última ventana para regularizar deuda de clientes con estos regímenes especiales (RG 5858 y 5875).",
+     "fuente": "Boletín Oficial", "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/349883/20261030"},
+    {"fecha": "2026-12-31", "categoria": "santa_fe", "prioridad": 1,
+     "titulo": "API Santa Fe: hasta el 31/12 para tramitar la exención de Ingresos Brutos de profesionales liberales (RG 143/2026)",
+     "por_que": "Aplica a vos y a colegas: sin el trámite completo no se obtiene la constancia de exención del art. 213 inc. l) del Código Fiscal.",
+     "fuente": "Colegio de Profesionales de Santa Fe", "url": "https://www.cpsf.org.ar/noticias/ver/2335"}
+  ],
+  "sin_novedades": ["auditoria"]
+}
